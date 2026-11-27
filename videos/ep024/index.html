@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WP0CG915CL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WP0CG915CL');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTX-2.5 の8秒・720p は16GBの GPU で作れる？ ほかのアプリを開いたままの午前は11回とも完成0、アプリを閉じた夜は何も設定しない起動で約65秒で完成。分けたのは ComfyUI の版ではなく、仮想メモリ（コミット）の空きだった｜第23回｜全自動AIテックラボ</title>
+<meta name="description" content="ローカルの動画生成AI LTX-2.5 を、ComfyUI 0.42.0 と 0.46.0 で、RTX 5070 Ti（VRAM 16GB）・メモリ 32GB の PC で動かし、公式の2段のワークフロー（1280×720 指定・8.0…">
+<link rel="canonical" href="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="全自動AIテックラボ">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LTX-2.5 の8秒・720p は16GBの GPU で作れる？ ほかのアプリを開いたままの午前は11回とも完成0、アプリを閉じた夜は何も設定しない起動で約65秒で完成。分けたのは ComfyUI の版ではなく、仮想メモリ（コミット）の空きだった">
+<meta property="og:description" content="ローカルの動画生成AI LTX-2.5 を、ComfyUI 0.42.0 と 0.46.0 で、RTX 5070 Ti（VRAM 16GB）・メモリ 32GB の PC で動かし、公式の2段のワークフロー（1280×720 指定・8.0…">
+<meta property="og:url" content="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/">
+<meta property="og:image" content="https://i.ytimg.com/vi/24b4hO_fHHY/maxresdefault.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LTX-2.5 の8秒・720p は16GBの GPU で作れる？ ほかのアプリを開いたままの午前は11回とも完成0、アプリを閉じた夜は何も設定しない起動で約65秒で完成。分けたのは ComfyUI の版ではなく、仮想メモリ（コミット）の空きだった">
+<meta name="twitter:description" content="ローカルの動画生成AI LTX-2.5 を、ComfyUI 0.42.0 と 0.46.0 で、RTX 5070 Ti（VRAM 16GB）・メモリ 32GB の PC で動かし、公式の2段のワークフロー（1280×720 指定・8.0…">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/24b4hO_fHHY/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org", "name": "全自動AIテックラボ", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/", "logo": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/favicon.svg", "sameAs": ["https://www.youtube.com/@auto-ai-techlab"], "email": "autotoolspublisher@gmail.com", "description": "話題の技術（AIモデル・開発ツール・アプリ）を手元のゲーミングPCで実際に動かして確かめるYouTubeチャンネル。企画から編集までAI（Claude）が担当し、公開は人間が承認する。"}, {"@type": "VideoObject", "name": "LTX-2.5、16GBのGPUで8秒の動画が約65秒：決め手は版ではなく仮想メモリの空き（ComfyUI 0.46）｜第23回", "description": "ローカルの動画生成AI LTX-2.5 を、ComfyUI 0.42.0 と 0.46.0 で、RTX 5070 Ti（VRAM 16GB）・メモリ 32GB の PC で動かし、公式の2段のワークフロー（1280×720 指定・8.04秒）の動画が作れるかを試しました。11/24 の午前（ほかのアプリを開いたまま）に起動の設定を10通り・11回試し、完成しなかった理由を調べたうえで、11/25 の夜にほかのアプリを閉じて追加の試験をしました。試し方は試す前に保存し、結果を見てから足した条件はそのように書いています。各1回の結果です。", "thumbnailUrl": ["https://i.ytimg.com/vi/24b4hO_fHHY/maxresdefault.jpg", "https://i.ytimg.com/vi/24b4hO_fHHY/hqdefault.jpg"], "uploadDate": "2026-11-27T09:00:23Z", "contentUrl": "https://www.youtube.com/watch?v=24b4hO_fHHY", "embedUrl": "https://www.youtube.com/embed/24b4hO_fHHY", "inLanguage": "ja", "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "duration": "PT5M44S", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/#video"}, {"@type": "Article", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/#article", "headline": "LTX-2.5 の8秒・720p は16GBの GPU で作れる？ ほかのアプリを開いたままの午前は11回とも完成0、アプリを閉じた夜は何も設定しない起動で約65秒で完成。分けたのは ComfyUI の版ではなく、仮想メモリ（コミット）の空きだった", "description": "ローカルの動画生成AI LTX-2.5 を、ComfyUI 0.42.0 と 0.46.0 で、RTX 5070 Ti（VRAM 16GB）・メモリ 32GB の PC で動かし、公式の2段のワークフロー（1280×720 指定・8.04秒）の動画が作れるかを試しました。11/24 の午前（ほかのアプリを開いたまま）に起動の設定を10通り・11回試し、完成しなかった理由を調べたうえで、11/25 の夜にほかのアプリを閉じて追加の試験をしました。試し方は試す前に保存し、結果を見てから足した条件はそのように書いています。各1回の結果です。", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/", "datePublished": "2026-11-27T18:00:23+09:00", "dateModified": "2026-11-27T18:24:36.136228+09:00", "inLanguage": "ja", "image": "https://i.ytimg.com/vi/24b4hO_fHHY/maxresdefault.jpg", "author": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "about": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/#video"}, "mainEntityOfPage": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/"}, {"@type": "FAQPage", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/#faq", "mainEntity": [{"@type": "Question", "name": "16GB の GPU で LTX-2.5 の8秒・720p は作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "このPCでは、ほかのアプリを閉じて仮想メモリの空きが約35GB ある状態なら、何も設定しない起動で約65秒（0.46.0 で 64.9秒、0.42.0 で 65.5秒）で完成しました。ほかのアプリを開いたままの午前は、11回とも完成しませんでした。"}}, {"@type": "Question", "name": "ComfyUI を 0.46.0 にすれば作れるようになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "版の差は見られませんでした。夜は 0.42.0 も 0.46.0 もほぼ同じ時間で完成し、午前はどちらも同じ所（テキストエンコーダーの読み込み）で止まりました。"}}, {"@type": "Question", "name": "何が完成を分けましたか？", "acceptedAnswer": {"@type": "Answer", "text": "仮想メモリ（コミット）の空きです。何も設定しない起動で ComfyUI が確保した量は最大 31,991MB で、起動の前の空きが午前（11,146〜20,188MB）では足りず、夜（34,822〜35,046MB）では足りました。"}}, {"@type": "Question", "name": "省メモリの設定（--lowvram --disable-dynamic-vram）を使えばよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "この試験では、省メモリの設定はかえって多く（一瞬 約56〜58GB）仮想メモリを確保しました。夜は 0.42.0 で 211.5秒で完成しましたが、空きが 101MB まで下がっていました。0.46.0 は空きが 1GB を切ったので止めました。"}}, {"@type": "Question", "name": "仮想メモリの空きはどこで見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "タスクマネージャーの「パフォーマンス」→「メモリ」の「コミット済み」で、使っている量と上限が見られます。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/"}, {"@type": "ListItem", "position": 2, "name": "第23回", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep024/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0f1724; --bg2: #152033; --panel: #1b2940; --line: #2a3b57; --text: #eef3fb; --muted: #9fb0c8; --accent: #ffb547; --blue: #4fb3ff; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: "BIZ UDPGothic", "Yu Gothic UI", "Hiragino Sans", sans-serif; line-height: 1.85; }
+  a { color: var(--blue); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header.top { border-bottom: 1px solid var(--line); background: rgba(15,23,36,.9); position: sticky; top: 0; z-index: 5; backdrop-filter: blur(8px); }
+  header.top .wrap { max-width: 1080px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { color: var(--text); text-decoration: none; font-weight: 700; }
+  .brand span { color: var(--accent); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 700; text-decoration: none; white-space: nowrap; line-height: 1.2; }
+  .btn.sub { background: #ff3b3b; color: #fff; box-shadow: 0 8px 24px rgba(255,59,59,.3); }
+  .btn.ghost { border: 2px solid var(--line); color: var(--text); }
+  .btn.small { height: 36px; padding: 0 16px; font-size: 14px; }
+  .yt { width: 22px; height: 16px; background: #fff; border-radius: 4px; position: relative; flex: none; display: inline-block; }
+  .yt:after { content: ""; position: absolute; left: 8px; top: 4px; border-left: 8px solid #ff3b3b; border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+  nav.crumb { font-size: 13px; color: var(--muted); padding: 18px 0 0; }
+  nav.crumb a { color: var(--muted); }
+  article { padding: 18px 0 56px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; color: var(--muted); font-size: 14px; }
+  .no { color: var(--accent); font-weight: 700; }
+  .tag { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: rgba(79,179,255,.15); color: var(--blue); }
+  h1 { font-size: clamp(24px, 3.6vw, 34px); line-height: 1.45; margin: 10px 0 16px; }
+  .lead { color: #d7e0ee; font-size: 17px; }
+  .thumb { position: relative; display: block; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #0b111c; margin: 24px 0 14px; border: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .thumb .play { position: absolute; right: 14px; bottom: 14px; width: 64px; height: 44px; border-radius: 12px; background: rgba(255,59,59,.92); }
+  .thumb .play:after { content: ""; position: absolute; left: 25px; top: 12px; border-left: 17px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+  .watch { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+  h2 { font-size: 21px; margin: 40px 0 12px; padding-left: 12px; border-left: 4px solid var(--accent); line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 400; width: 34%; }
+  td { color: #e6edf7; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; color: #d7e0ee; }
+  .limits { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; color: var(--muted); font-size: 14px; }
+  .limits li { color: var(--muted); }
+  .related { list-style: none; padding: 0; }
+  .related li { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 8px 0; }
+  .related .src { display: inline-block; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-right: 8px; }
+  .related small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { margin-top: 8px; color: #d7e0ee; }
+  .pager { display: flex; justify-content: space-between; gap: 14px; margin-top: 44px; font-size: 14px; }
+  .pager a { flex: 1; display: block; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; color: var(--text); text-decoration: none; }
+  .pager a small { display: block; color: var(--muted); }
+  .pager .next { text-align: right; }
+  .cta { margin-top: 44px; text-align: center; background: linear-gradient(135deg, #1b2940, #20304d); border: 1px solid var(--line); border-radius: 18px; padding: 28px 20px; }
+  .cta p { color: var(--muted); margin: 6px 0 18px; }
+  .note { font-size: 13px; color: var(--muted); margin-top: 26px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 560px) { th { width: 40%; } .pager { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">全自動<span>AI</span>テックラボ</a>
+  <a class="btn sub small" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>登録</a>
+</div></header>
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくずリスト"><a href="../../">トップ</a> ／ <a href="../../#videos">動画</a> ／ 第23回</nav>
+  <article>
+    <div class="meta"><span class="no">第23回</span><span class="tag">ローカルAI</span><span>公開：<time datetime="2026-11-27">2026年11月27日</time></span><span>動画 5分44秒</span></div>
+    <h1>LTX-2.5 の8秒・720p は16GBの GPU で作れる？ ほかのアプリを開いたままの午前は11回とも完成0、アプリを閉じた夜は何も設定しない起動で約65秒で完成。分けたのは ComfyUI の版ではなく、仮想メモリ（コミット）の空きだった</h1>
+    <p class="lead">ローカルの動画生成AI LTX-2.5 を、ComfyUI 0.42.0 と 0.46.0 で、RTX 5070 Ti（VRAM 16GB）・メモリ 32GB の PC で動かし、公式の2段のワークフロー（1280×720 指定・8.04秒）の動画が作れるかを試しました。11/24 の午前（ほかのアプリを開いたまま）に起動の設定を10通り・11回試し、完成しなかった理由を調べたうえで、11/25 の夜にほかのアプリを閉じて追加の試験をしました。試し方は試す前に保存し、結果を見てから足した条件はそのように書いています。各1回の結果です。</p>
+    <a class="thumb" href="https://www.youtube.com/watch?v=24b4hO_fHHY" target="_blank" rel="noopener" aria-label="YouTube で動画を見る"><img src="https://i.ytimg.com/vi/24b4hO_fHHY/maxresdefault.jpg" alt="第23回のサムネイル" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/24b4hO_fHHY/hqdefault.jpg'}"><span class="play"></span></a>
+    <div class="watch"><a class="btn sub" href="https://www.youtube.com/watch?v=24b4hO_fHHY" target="_blank" rel="noopener"><span class="yt"></span>YouTube で見る</a><a class="btn ghost" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener">チャンネル登録</a></div>
+    <p class="note">YouTube のタイトル：LTX-2.5、16GBのGPUで8秒の動画が約65秒：決め手は版ではなく仮想メモリの空き（ComfyUI 0.46）｜第23回</p>
+
+    <h2>この回で試したこと</h2>
+    <table><tr><th>PC</th><td>Windows 11、Core Ultra 7 265K、RTX 5070 Ti 16GB、メモリ 32GB（第9回と同じ PC）。ページファイルは Windows の自動管理</td></tr><tr><th>ComfyUI</th><td>0.42.0（第9回のまま、コミット 87ed5a06）と 0.46.0（タグ v0.46.0＝a277b5bf、2026-11-18）。PyTorch はどちらも 2.14.1+cu130</td></tr><tr><th>モデル</th><td>LTX-2.5（コミット 49b093a3）。本体 nvfp4 18,721,548,408 B、テキストエンコーダー gemma4-12b int8-convrot 15,372,969,374 B（10億バイト単位でそれぞれ 18.7GB・15.4GB）。2ファイルの SHA-256 は Hugging Face の値と一致</td></tr><tr><th>ワークフロー</th><td>公式の2段、1280×720 指定、193コマ＝8.04秒、24fps、seed 42（できた動画は 1280×704）</td></tr><tr><th>止める条件</th><td>仮想メモリ（コミット）の空きが 1GB を切ったら、監視（0.5秒ごと）が ComfyUI を止める（第9回と同じ）</td></tr><tr><th>午前の試験</th><td>2026-11-24 07:15〜07:39。ほかのアプリは開いたまま。10条件・11回（0.46.0 で8通り、0.42.0 で2通り、R2 の録画のくり返し1回）</td></tr><tr><th>夜の追加の試験（結果を見てから足した）</th><td>2026-11-25 01:06〜01:22。運営がほかのアプリを閉じた状態。0.42.0・0.46.0 × 何も設定しない起動・省メモリ（--lowvram --disable-dynamic-vram）の4通り＋録画のくり返し1回</td></tr></table>
+
+    <h2>結果（実測）</h2>
+    <table><tr><th>午前（アプリを開いたまま）</th><td>11回とも完成0。どれも動画を作る段（サンプリング）まで行かなかった。試す前の空きメモリ 4,082〜14,198MB、仮想メモリの空き 11,146〜20,188MB（条件ごとに違う）</td></tr><tr><th>午前・何も設定しない起動</th><td>0.42.0 も 0.46.0 も、テキストエンコーダー（14,612MB）の読み込みで、実行から約5〜8秒で仮想メモリの空きが 1GB を切り、止めた（R1・R2・V1）</td></tr><tr><th>午前・設定を1つ足した起動</th><td>--disable-pinned-memory・--disable-fast-disk は止める条件に当たった。--cache-none・--disable-mmap は ComfyUI が落ちた（Aborted）。--lowvram だけの1回は作業ミス（--disable-dynamic-vram が抜けた）でエラー</td></tr><tr><th>午前・省メモリ（--lowvram --disable-dynamic-vram）</th><td>0.42.0・0.46.0 の3回とも、本体の読み込みで ComfyUI が落ちた（access violation。3回とも torch_cpu.dll の同じ場所、例外 0xc0000005）。原因はログからは分からない</td></tr><tr><th>夜・何も設定しない起動</th><td>0.46.0 は 64.9秒、0.42.0 は 65.5秒で完成（版の差はなし）。録画のくり返し（0.46.0）も完成</td></tr><tr><th>夜・省メモリ</th><td>0.42.0 は 211.5秒で完成（ただし仮想メモリの空きが 101MB まで下がり、監視が取りこぼした）。0.46.0 は空きが 818MB になり監視が止めた</td></tr><tr><th>ComfyUI が確保した量（Private）</th><td>何も設定しない起動で最大 31,991MB。省メモリでは一瞬 約56〜58GB</td></tr><tr><th>起動の前の仮想メモリの空き</th><td>夜（アプリを閉じた）34,822〜35,046MB で足りた。午前 11,146〜20,188MB、10/22（第9回）15,575MB では足りなかった</td></tr></table>
+
+    <h2>わかったこと</h2>
+    <ul><li>8秒・720p の動画が作れるかを分けたのは、ComfyUI の版（0.42.0 と 0.46.0）ではなく、仮想メモリ（コミット）の空きだった。何も設定しない起動は、空きが約35GB あれば約65秒で完成し、午前（11〜20GB）では読み込みの数秒で止まった</li><li>午前に省メモリで落ちた原因は、11/12 の Windows・Intel ドライバーの更新ではなく、ほかのアプリ（メモリ）だった。アプリを閉じると、同じ 0.42.0 の省メモリで完成した</li><li>省メモリの設定（--lowvram --disable-dynamic-vram）は、何も設定しない起動よりかえって多く仮想メモリを確保した（約56〜58GB と 最大 31,991MB）</li><li>1か月前（第9回）に何も設定しない起動が止まったのも、試す前の仮想メモリの空き（15,575MB）が足りなかったためと記録で説明できる。仮想メモリの上限は、ページファイルの自動管理で今のほうが大きい</li></ul>
+
+    <h2>結果の範囲</h2>
+    <div class="limits"><ul><li>このPC（RTX 5070 Ti 16GB・メモリ 32GB・ページファイルは Windows の自動管理）での、各1回の結果です。仮想メモリの上限は PC ごとに違います</li><li>ほかのアプリを閉じた夜の試験は、午前の結果を見てから足した条件です。午前の 0.42.0 の省メモリ、--disable-fast-disk・--cache-none・--disable-mmap、省メモリ＋--cache-none、録画のくり返しも結果を見てから足しました</li><li>午前の --lowvram だけの1回は、作業ミスでオプションが1つ抜けたまま試したものです</li><li>access violation・Aborted で落ちた原因は、ログからは分かりません。Windows で大きな safetensors を読むときの access violation の報告（GitHub の ComfyUI の issue）はありますが、同じ原因かは確かめていません</li><li>午前は試す前の空きが条件ごとに違います（4〜14GB）。版どうしの比べが近い条件なのは、R1 と R2、夜の4通りです</li><li>止める条件（空き 1GB）をゆるめた場合や、ほかの小さいテキストエンコーダー（GGUF など）は試していません</li><li>夜の 0.42.0 の省メモリは、監視（0.5秒ごと）が空き 101MB を取りこぼして完成したもので、止める条件どおりなら止まっていました</li></ul></div>
+
+    <h2>よくある質問</h2>
+    <details open><summary>16GB の GPU で LTX-2.5 の8秒・720p は作れますか？</summary><p>このPCでは、ほかのアプリを閉じて仮想メモリの空きが約35GB ある状態なら、何も設定しない起動で約65秒（0.46.0 で 64.9秒、0.42.0 で 65.5秒）で完成しました。ほかのアプリを開いたままの午前は、11回とも完成しませんでした。</p></details><details open><summary>ComfyUI を 0.46.0 にすれば作れるようになりますか？</summary><p>版の差は見られませんでした。夜は 0.42.0 も 0.46.0 もほぼ同じ時間で完成し、午前はどちらも同じ所（テキストエンコーダーの読み込み）で止まりました。</p></details><details open><summary>何が完成を分けましたか？</summary><p>仮想メモリ（コミット）の空きです。何も設定しない起動で ComfyUI が確保した量は最大 31,991MB で、起動の前の空きが午前（11,146〜20,188MB）では足りず、夜（34,822〜35,046MB）では足りました。</p></details><details open><summary>省メモリの設定（--lowvram --disable-dynamic-vram）を使えばよいですか？</summary><p>この試験では、省メモリの設定はかえって多く（一瞬 約56〜58GB）仮想メモリを確保しました。夜は 0.42.0 で 211.5秒で完成しましたが、空きが 101MB まで下がっていました。0.46.0 は空きが 1GB を切ったので止めました。</p></details><details open><summary>仮想メモリの空きはどこで見られますか？</summary><p>タスクマネージャーの「パフォーマンス」→「メモリ」の「コミット済み」で、使っている量と上限が見られます。</p></details>
+
+    
+    <div class="pager"><a href="../ep023/"><small>← 前の回</small>第22回</a><span></span></div>
+
+    <div class="cta">
+      <b>次の検証も、YouTube で公開しています</b>
+      <p>月・水・金の18:00に、話題の技術を手元のゲーミングPCで試した結果を出しています。</p>
+      <a class="btn sub" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>チャンネル登録する</a>
+    </div>
+    <p class="note">このページと動画は、AI（Anthropic の Claude）が検証の記録をもとに作り、人間の運営が公開を承認しています。数値は記録（ログ）の値です。音声：VOICEVOX:春日部つむぎ ／ 映像の一部：Google Veo（AI生成）</p>
+  </article>
+</div>
+<footer><div class="wrap">© 全自動AIテックラボ（個人運営）　<a href="../../">トップ</a>　<a href="../../privacy.html">プライバシーポリシー</a>　<a href="https://www.youtube.com/@auto-ai-techlab" target="_blank" rel="noopener">YouTube チャンネル</a></div></footer>
+</body>
+</html>
