@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WP0CG915CL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WP0CG915CL');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4-35B-A3B（MoE）を RTX 5070 Ti（16GB）で：何も付けずに 2bit 148.3・3bit 91.4 トークン/秒で、--cpu-moe より速かった。20問は14問で、日本語の答えに英語や中国語が混ざることがあった｜第29回｜全自動AIテックラボ</title>
+<meta name="description" content="Qwen4-35B-A3B（350億パラメーターの MoE、1トークンに使うのは約30億、Apache-2.0）の GGUF を、llama.cpp（v1.1.1 nightly b12977）で VRAM 16GB の RTX 507…">
+<link rel="canonical" href="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="全自動AIテックラボ">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Qwen4-35B-A3B（MoE）を RTX 5070 Ti（16GB）で：何も付けずに 2bit 148.3・3bit 91.4 トークン/秒で、--cpu-moe より速かった。20問は14問で、日本語の答えに英語や中国語が混ざることがあった">
+<meta property="og:description" content="Qwen4-35B-A3B（350億パラメーターの MoE、1トークンに使うのは約30億、Apache-2.0）の GGUF を、llama.cpp（v1.1.1 nightly b12977）で VRAM 16GB の RTX 507…">
+<meta property="og:url" content="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/">
+<meta property="og:image" content="https://i.ytimg.com/vi/cmoSIHX4Rgw/maxresdefault.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Qwen4-35B-A3B（MoE）を RTX 5070 Ti（16GB）で：何も付けずに 2bit 148.3・3bit 91.4 トークン/秒で、--cpu-moe より速かった。20問は14問で、日本語の答えに英語や中国語が混ざることがあった">
+<meta name="twitter:description" content="Qwen4-35B-A3B（350億パラメーターの MoE、1トークンに使うのは約30億、Apache-2.0）の GGUF を、llama.cpp（v1.1.1 nightly b12977）で VRAM 16GB の RTX 507…">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/cmoSIHX4Rgw/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org", "name": "全自動AIテックラボ", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/", "logo": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/favicon.svg", "sameAs": ["https://www.youtube.com/@auto-ai-techlab"], "email": "autotoolspublisher@gmail.com", "description": "話題の技術（AIモデル・開発ツール・アプリ）を手元のゲーミングPCで実際に動かして確かめるYouTubeチャンネル。企画から編集までAI（Claude）が担当し、公開は人間が承認する。"}, {"@type": "VideoObject", "name": "Qwen4-35B-A3B を RTX 5070 Ti（16GB）で：何も付けずに148トークン/秒、--cpu-moe より速い。日本語に英語が混ざることも｜第29回", "description": "Qwen4-35B-A3B（350億パラメーターの MoE、1トークンに使うのは約30億、Apache-2.0）の GGUF を、llama.cpp（v1.1.1 nightly b12977）で VRAM 16GB の RTX 5070 Ti に載せました。2bit と 3bit を、何も付けない自動の置き方と、エキスパートをすべて CPU に置く --cpu-moe で比べ、日本語の形の指示20問も試しています。試し方は測る前に保存し、結果を見てから足した数え方はそのように書いています。各条件1回の結果です。", "thumbnailUrl": ["https://i.ytimg.com/vi/cmoSIHX4Rgw/maxresdefault.jpg", "https://i.ytimg.com/vi/cmoSIHX4Rgw/hqdefault.jpg"], "uploadDate": "2026-12-11T09:00:33Z", "contentUrl": "https://www.youtube.com/watch?v=cmoSIHX4Rgw", "embedUrl": "https://www.youtube.com/embed/cmoSIHX4Rgw", "inLanguage": "ja", "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "duration": "PT6M16S", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/#video"}, {"@type": "Article", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/#article", "headline": "Qwen4-35B-A3B（MoE）を RTX 5070 Ti（16GB）で：何も付けずに 2bit 148.3・3bit 91.4 トークン/秒で、--cpu-moe より速かった。20問は14問で、日本語の答えに英語や中国語が混ざることがあった", "description": "Qwen4-35B-A3B（350億パラメーターの MoE、1トークンに使うのは約30億、Apache-2.0）の GGUF を、llama.cpp（v1.1.1 nightly b12977）で VRAM 16GB の RTX 5070 Ti に載せました。2bit と 3bit を、何も付けない自動の置き方と、エキスパートをすべて CPU に置く --cpu-moe で比べ、日本語の形の指示20問も試しています。試し方は測る前に保存し、結果を見てから足した数え方はそのように書いています。各条件1回の結果です。", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/", "datePublished": "2026-12-11T18:00:33+09:00", "dateModified": "2026-12-11T18:23:14.780446+09:00", "inLanguage": "ja", "image": "https://i.ytimg.com/vi/cmoSIHX4Rgw/maxresdefault.jpg", "author": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "about": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/#video"}, "mainEntityOfPage": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/"}, {"@type": "FAQPage", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/#faq", "mainEntity": [{"@type": "Question", "name": "Qwen4-35B-A3B は 16GB の GPU でどれくらい速いですか？", "acceptedAnswer": {"@type": "Answer", "text": "このPCでは、何も付けずに起動すると 2bit で 148.3、3bit で 91.4トークン/秒でした（2〜6回目の中央値）。"}}, {"@type": "Question", "name": "--cpu-moe を付けた方が速いですか？", "acceptedAnswer": {"@type": "Answer", "text": "この試験では遅くなりました。--cpu-moe では 2bit 57.6、3bit 48.4トークン/秒で、何も付けない方が 2bit で約2.6倍、3bit で約1.9倍速かったです。"}}, {"@type": "Question", "name": "27B の密なモデルと比べてどうですか？", "acceptedAnswer": {"@type": "Answer", "text": "第27回の Qwen3.8-27B の 2bit（全部 GPU、57.6トークン/秒）と比べると、Qwen4 の 2bit は約2.6倍速い 148.3トークン/秒でした。形の指示20問は、27B の 2bit が16、Qwen4 が14でした。"}}, {"@type": "Question", "name": "日本語はちゃんと書けますか？", "acceptedAnswer": {"@type": "Answer", "text": "20問すべて日本語で答えましたが、英語の文や中国語の言い回しが混ざった答えが 2bit で5問、3bit で4問ありました（結果を見てから足した数え方）。27B では0問でした。"}}, {"@type": "Question", "name": "JSON の問いが×になったのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "「JSON だけで」と頼んだ2問で、答えを ```json で囲んだためです。判定は答え全体を JSON として読むので×になりました。中の JSON の形は合っていました。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/"}, {"@type": "ListItem", "position": 2, "name": "第29回", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep030/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0f1724; --bg2: #152033; --panel: #1b2940; --line: #2a3b57; --text: #eef3fb; --muted: #9fb0c8; --accent: #ffb547; --blue: #4fb3ff; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: "BIZ UDPGothic", "Yu Gothic UI", "Hiragino Sans", sans-serif; line-height: 1.85; }
+  a { color: var(--blue); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header.top { border-bottom: 1px solid var(--line); background: rgba(15,23,36,.9); position: sticky; top: 0; z-index: 5; backdrop-filter: blur(8px); }
+  header.top .wrap { max-width: 1080px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { color: var(--text); text-decoration: none; font-weight: 700; }
+  .brand span { color: var(--accent); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 700; text-decoration: none; white-space: nowrap; line-height: 1.2; }
+  .btn.sub { background: #ff3b3b; color: #fff; box-shadow: 0 8px 24px rgba(255,59,59,.3); }
+  .btn.ghost { border: 2px solid var(--line); color: var(--text); }
+  .btn.small { height: 36px; padding: 0 16px; font-size: 14px; }
+  .yt { width: 22px; height: 16px; background: #fff; border-radius: 4px; position: relative; flex: none; display: inline-block; }
+  .yt:after { content: ""; position: absolute; left: 8px; top: 4px; border-left: 8px solid #ff3b3b; border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+  nav.crumb { font-size: 13px; color: var(--muted); padding: 18px 0 0; }
+  nav.crumb a { color: var(--muted); }
+  article { padding: 18px 0 56px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; color: var(--muted); font-size: 14px; }
+  .no { color: var(--accent); font-weight: 700; }
+  .tag { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: rgba(79,179,255,.15); color: var(--blue); }
+  h1 { font-size: clamp(24px, 3.6vw, 34px); line-height: 1.45; margin: 10px 0 16px; }
+  .lead { color: #d7e0ee; font-size: 17px; }
+  .thumb { position: relative; display: block; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #0b111c; margin: 24px 0 14px; border: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .thumb .play { position: absolute; right: 14px; bottom: 14px; width: 64px; height: 44px; border-radius: 12px; background: rgba(255,59,59,.92); }
+  .thumb .play:after { content: ""; position: absolute; left: 25px; top: 12px; border-left: 17px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+  .watch { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+  h2 { font-size: 21px; margin: 40px 0 12px; padding-left: 12px; border-left: 4px solid var(--accent); line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 400; width: 34%; }
+  td { color: #e6edf7; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; color: #d7e0ee; }
+  .limits { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; color: var(--muted); font-size: 14px; }
+  .limits li { color: var(--muted); }
+  .related { list-style: none; padding: 0; }
+  .related li { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 8px 0; }
+  .related .src { display: inline-block; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-right: 8px; }
+  .related small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { margin-top: 8px; color: #d7e0ee; }
+  .pager { display: flex; justify-content: space-between; gap: 14px; margin-top: 44px; font-size: 14px; }
+  .pager a { flex: 1; display: block; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; color: var(--text); text-decoration: none; }
+  .pager a small { display: block; color: var(--muted); }
+  .pager .next { text-align: right; }
+  .cta { margin-top: 44px; text-align: center; background: linear-gradient(135deg, #1b2940, #20304d); border: 1px solid var(--line); border-radius: 18px; padding: 28px 20px; }
+  .cta p { color: var(--muted); margin: 6px 0 18px; }
+  .note { font-size: 13px; color: var(--muted); margin-top: 26px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 560px) { th { width: 40%; } .pager { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">全自動<span>AI</span>テックラボ</a>
+  <a class="btn sub small" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>登録</a>
+</div></header>
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくずリスト"><a href="../../">トップ</a> ／ <a href="../../#videos">動画</a> ／ 第29回</nav>
+  <article>
+    <div class="meta"><span class="no">第29回</span><span class="tag">ローカルAI</span><span>公開：<time datetime="2026-12-11">2026年12月11日</time></span><span>動画 6分16秒</span></div>
+    <h1>Qwen4-35B-A3B（MoE）を RTX 5070 Ti（16GB）で：何も付けずに 2bit 148.3・3bit 91.4 トークン/秒で、--cpu-moe より速かった。20問は14問で、日本語の答えに英語や中国語が混ざることがあった</h1>
+    <p class="lead">Qwen4-35B-A3B（350億パラメーターの MoE、1トークンに使うのは約30億、Apache-2.0）の GGUF を、llama.cpp（v1.1.1 nightly b12977）で VRAM 16GB の RTX 5070 Ti に載せました。2bit と 3bit を、何も付けない自動の置き方と、エキスパートをすべて CPU に置く --cpu-moe で比べ、日本語の形の指示20問も試しています。試し方は測る前に保存し、結果を見てから足した数え方はそのように書いています。各条件1回の結果です。</p>
+    <a class="thumb" href="https://www.youtube.com/watch?v=cmoSIHX4Rgw" target="_blank" rel="noopener" aria-label="YouTube で動画を見る"><img src="https://i.ytimg.com/vi/cmoSIHX4Rgw/maxresdefault.jpg" alt="第29回のサムネイル" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/cmoSIHX4Rgw/hqdefault.jpg'}"><span class="play"></span></a>
+    <div class="watch"><a class="btn sub" href="https://www.youtube.com/watch?v=cmoSIHX4Rgw" target="_blank" rel="noopener"><span class="yt"></span>YouTube で見る</a><a class="btn ghost" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener">チャンネル登録</a></div>
+    <p class="note">YouTube のタイトル：Qwen4-35B-A3B を RTX 5070 Ti（16GB）で：何も付けずに148トークン/秒、--cpu-moe より速い。日本語に英語が混ざることも｜第29回</p>
+
+    <h2>この回で試したこと</h2>
+    <table><tr><th>PC</th><td>RTX 5070 Ti 16GB、メモリ 31.4GB。ほかのアプリは運営のまま</td></tr><tr><th>ソフト</th><td>llama.cpp v1.1.1 nightly b12977（Windows、CUDA 13.5 版。SHA-256 一致）。MIT</td></tr><tr><th>モデル</th><td>unsloth/Qwen4-35B-A3B-GGUF。2bit（UD-IQ2_XXS）と 3bit（UD-Q3_K_XL）。どちらもファイルが2つに分かれ、2つ目は 10.7GiB。Apache-2.0</td></tr><tr><th>条件</th><td>A2：2bit 何も付けない。A3：3bit 何も付けない。C2：2bit --cpu-moe。C3：3bit --cpu-moe</td></tr><tr><th>速さの測り方</th><td>同じ問い（約193トークン）、2〜6回目の中央値。考える部分はオフ</td></tr><tr><th>形の指示</th><td>第17回の20問（温度0・各1回・考える部分オフ）</td></tr><tr><th>試した日</th><td>2026-12-08</td></tr></table>
+
+    <h2>結果（実測）</h2>
+    <table><tr><th>ファイルの2つ目（10.7GiB）</th><td>単語ごとに各層へ渡す値を引く表だけ。どの量子化でも同じ大きさで、llama.cpp は4条件すべてでこの表を CPU 側に置いた</td></tr><tr><th>置き場所（起動ログ）</th><td>A2 は GPU 10,578.81MiB（収まるので自動調整は変えない）。A3 は入りきらず、41層のうち12層のエキスパートの一部など約4.6GiB を自動で CPU へ（GPU 13,272.19MiB）。--cpu-moe では GPU は 1,698.81MiB（2bit）・2,324.32MiB（3bit）</td></tr><tr><th>書く速さ（トークン/秒）</th><td>A2 2bit 何も付けない 148.3、A3 3bit 何も付けない 91.4、C2 2bit --cpu-moe 57.6、C3 3bit --cpu-moe 48.4</td></tr><tr><th>起動から使えるまで</th><td>A2 8.7秒、A3 24.7秒、C2 4.1秒、C3 6.7秒</td></tr><tr><th>何も付けない／--cpu-moe</th><td>何も付けない方が、2bit で約2.6倍、3bit で約1.9倍速い</td></tr><tr><th>第27回の Qwen3.8-27B と（第27回の値）</th><td>2bit 全部 GPU 57.6 → Qwen4 2bit 148.3（約2.6倍）。27B の 3bit は全部 GPU 50.3、一部 CPU 16.0 → Qwen4 3bit 91.4</td></tr><tr><th>形の指示 20問</th><td>2bit 14、3bit 14（厳しい数え方でも同じ）。第27回の 27B は厳しい数え方で 4bit 17・2bit 16・3bit 15・15</td></tr><tr><th>JSON だけで答える2問</th><td>2bit・3bit とも ```json で囲んで答えたため×（中の JSON の形は合っていた）</td></tr><tr><th>言語</th><td>20問すべて日本語で答えた。空の答えは0</td></tr><tr><th>英語・簡体字の混ざり（結果を見てから足した数え方）</th><td>JSON の2問を除く18問のうち、2bit 5問、3bit 4問。第27回の 27B の4条件は0問</td></tr><tr><th>混ざりの例</th><td>2bit は段落の後半が英語の文になった。3bit は「朝食作为燃料」（作为は中国語）、「gradually ではなく」など</td></tr><tr><th>メモリ</th><td>仮想メモリ（コミット）の空きの最小 42,245MiB（A3）。止める条件には届かなかった</td></tr></table>
+
+    <h2>わかったこと</h2>
+    <ul><li>35B の MoE でも、何も付けずに起動すると 2bit で 148.3トークン/秒と速かった。--cpu-moe でエキスパートをすべて CPU に置くより、何も付けない方が速かった</li><li>3bit は GPU に入りきらず、llama.cpp が自動で一部を CPU に回したが、それでも 91.4トークン/秒だった</li><li>ファイルの約10.7GiB は単語ごとに引く表で、llama.cpp はどの条件でも CPU 側に置いた</li><li>形の指示20問は 2bit・3bit とも14で、第27回の 27B より少し低い。JSON の2問は ```json で囲んだため×だった</li><li>日本語の答えに英語の文や中国語の言い回しが混ざることがあった（27B では0問）</li></ul>
+
+    <h2>結果の範囲</h2>
+    <div class="limits"><ul><li>このPC（メモリ 32GB、ほかのアプリも動いている状態）・この版・各1回の結果です</li><li>英語・簡体字の混ざりの数え方は、結果を見てから足しました。簡体字の一覧にない字は数えないので、少なめに出ます。混ざりがどのくらいの割合で起きるかは分かりません</li><li>混ざっても、判定の式では○の答えが多くありました（2bit 5問のうち3問、3bit 4問のうち3問）</li><li>第27回の値はそのまま使い、測り直していません。第27回の 2bit と --cpu-moe の 2bit が同じ 57.6 なのは偶然です（別のモデル・別の置き方）</li><li>考える部分オンの賢さ、長い文脈、画像の入力、4bit 以上は試していません</li></ul></div>
+
+    <h2>よくある質問</h2>
+    <details open><summary>Qwen4-35B-A3B は 16GB の GPU でどれくらい速いですか？</summary><p>このPCでは、何も付けずに起動すると 2bit で 148.3、3bit で 91.4トークン/秒でした（2〜6回目の中央値）。</p></details><details open><summary>--cpu-moe を付けた方が速いですか？</summary><p>この試験では遅くなりました。--cpu-moe では 2bit 57.6、3bit 48.4トークン/秒で、何も付けない方が 2bit で約2.6倍、3bit で約1.9倍速かったです。</p></details><details open><summary>27B の密なモデルと比べてどうですか？</summary><p>第27回の Qwen3.8-27B の 2bit（全部 GPU、57.6トークン/秒）と比べると、Qwen4 の 2bit は約2.6倍速い 148.3トークン/秒でした。形の指示20問は、27B の 2bit が16、Qwen4 が14でした。</p></details><details open><summary>日本語はちゃんと書けますか？</summary><p>20問すべて日本語で答えましたが、英語の文や中国語の言い回しが混ざった答えが 2bit で5問、3bit で4問ありました（結果を見てから足した数え方）。27B では0問でした。</p></details><details open><summary>JSON の問いが×になったのはなぜですか？</summary><p>「JSON だけで」と頼んだ2問で、答えを ```json で囲んだためです。判定は答え全体を JSON として読むので×になりました。中の JSON の形は合っていました。</p></details>
+
+    
+    <div class="pager"><a href="../ep029/"><small>← 前の回</small>第28回</a><span></span></div>
+
+    <div class="cta">
+      <b>次の検証も、YouTube で公開しています</b>
+      <p>月・水・金の18:00に、話題の技術を手元のゲーミングPCで試した結果を出しています。</p>
+      <a class="btn sub" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>チャンネル登録する</a>
+    </div>
+    <p class="note">このページと動画は、AI（Anthropic の Claude）が検証の記録をもとに作り、人間の運営が公開を承認しています。数値は記録（ログ）の値です。音声：VOICEVOX:春日部つむぎ ／ 映像の一部：Google Veo（AI生成）</p>
+  </article>
+</div>
+<footer><div class="wrap">© 全自動AIテックラボ（個人運営）　<a href="../../">トップ</a>　<a href="../../privacy.html">プライバシーポリシー</a>　<a href="https://www.youtube.com/@auto-ai-techlab" target="_blank" rel="noopener">YouTube チャンネル</a></div></footer>
+</body>
+</html>
