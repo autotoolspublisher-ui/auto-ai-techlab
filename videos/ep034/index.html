@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WP0CG915CL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WP0CG915CL');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LM Studio で Qwen4-35B-A3B（2bit）を動かすと：既定では 30.0トークン/秒で llama.cpp 直の約5分の1。全部 GPU に載せても 126.3 で約12%遅く、温度0でも20問中18問で答えが違った｜第33回｜全自動AIテックラボ</title>
+<meta name="description" content="第29回で llama.cpp に直接載せた Qwen4-35B-A3B を、同じモデルのファイルのまま LM Studio 0.4.31 で動かし、速さと答えが同じになるかを比べました。LM Studio の既定の載せ方と、全部を G…">
+<link rel="canonical" href="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="全自動AIテックラボ">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LM Studio で Qwen4-35B-A3B（2bit）を動かすと：既定では 30.0トークン/秒で llama.cpp 直の約5分の1。全部 GPU に載せても 126.3 で約12%遅く、温度0でも20問中18問で答えが違った">
+<meta property="og:description" content="第29回で llama.cpp に直接載せた Qwen4-35B-A3B を、同じモデルのファイルのまま LM Studio 0.4.31 で動かし、速さと答えが同じになるかを比べました。LM Studio の既定の載せ方と、全部を G…">
+<meta property="og:url" content="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/">
+<meta property="og:image" content="https://i.ytimg.com/vi/fqrn94s77wg/maxresdefault.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LM Studio で Qwen4-35B-A3B（2bit）を動かすと：既定では 30.0トークン/秒で llama.cpp 直の約5分の1。全部 GPU に載せても 126.3 で約12%遅く、温度0でも20問中18問で答えが違った">
+<meta name="twitter:description" content="第29回で llama.cpp に直接載せた Qwen4-35B-A3B を、同じモデルのファイルのまま LM Studio 0.4.31 で動かし、速さと答えが同じになるかを比べました。LM Studio の既定の載せ方と、全部を G…">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/fqrn94s77wg/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org", "name": "全自動AIテックラボ", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/", "logo": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/favicon.svg", "sameAs": ["https://www.youtube.com/@auto-ai-techlab"], "email": "autotoolspublisher@gmail.com", "description": "話題の技術（AIモデル・開発ツール・アプリ）を手元のゲーミングPCで実際に動かして確かめるYouTubeチャンネル。企画から編集までAI（Claude）が担当し、公開は人間が承認する。"}, {"@type": "VideoObject", "name": "LM Studio × Qwen4-35B、16GBのGPUで既定のままだと30トークン/秒｜第33回", "description": "第29回で llama.cpp に直接載せた Qwen4-35B-A3B を、同じモデルのファイルのまま LM Studio 0.4.31 で動かし、速さと答えが同じになるかを比べました。LM Studio の既定の載せ方と、全部を GPU に載せる指定を試し、llama.cpp 直も同じ日に測り直しています。試し方は LM Studio を入れる前に保存し、結果を見てから足した条件はそのように書いています。各条件1回の結果です。", "thumbnailUrl": ["https://i.ytimg.com/vi/fqrn94s77wg/maxresdefault.jpg", "https://i.ytimg.com/vi/fqrn94s77wg/hqdefault.jpg"], "uploadDate": "2026-12-21T09:00:00Z", "contentUrl": "https://www.youtube.com/watch?v=fqrn94s77wg", "embedUrl": "https://www.youtube.com/embed/fqrn94s77wg", "inLanguage": "ja", "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "duration": "PT7M53S", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/#video"}, {"@type": "Article", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/#article", "headline": "LM Studio で Qwen4-35B-A3B（2bit）を動かすと：既定では 30.0トークン/秒で llama.cpp 直の約5分の1。全部 GPU に載せても 126.3 で約12%遅く、温度0でも20問中18問で答えが違った", "description": "第29回で llama.cpp に直接載せた Qwen4-35B-A3B を、同じモデルのファイルのまま LM Studio 0.4.31 で動かし、速さと答えが同じになるかを比べました。LM Studio の既定の載せ方と、全部を GPU に載せる指定を試し、llama.cpp 直も同じ日に測り直しています。試し方は LM Studio を入れる前に保存し、結果を見てから足した条件はそのように書いています。各条件1回の結果です。", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/", "datePublished": "2026-12-21T18:00:00+09:00", "dateModified": "2026-12-21T18:23:24.746149+09:00", "inLanguage": "ja", "image": "https://i.ytimg.com/vi/fqrn94s77wg/maxresdefault.jpg", "author": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "about": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/#video"}, "mainEntityOfPage": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/"}, {"@type": "FAQPage", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/#faq", "mainEntity": [{"@type": "Question", "name": "LM Studio で動かすと llama.cpp と同じ速さになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "この試験ではなりませんでした。2bit は LM Studio の既定で 30.0、全部 GPU に載せる指定で 126.3トークン/秒で、llama.cpp 直（144.2）より遅かったです。"}}, {"@type": "Question", "name": "なぜ既定だと遅いのですか？", "acceptedAnswer": {"@type": "Answer", "text": "LM Studio が 41層のうち20層しか GPU に載せなかったためです。モデルの大きさを 24.82GB と見積もりましたが、実際に GPU で使ったのは約11.1GiB でした。"}}, {"@type": "Question", "name": "3bit はどうでしたか？", "acceptedAnswer": {"@type": "Answer", "text": "既定で 19.4、全部 GPU で 4.5トークン/秒でした。全部 GPU では 16GB を使い切って PC のメモリに回り、遅くなりました。llama.cpp 直（第29回）は 91.4 でした。"}}, {"@type": "Question", "name": "答えは同じになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "温度0・同じ問いでも、20問中18問で答えが違いました。同じ語を避ける設定（repeat penalty）を 1.0 にすると、同じ答えは5問に増えました（結果を見てから足した試し）。"}}, {"@type": "Question", "name": "形の指示の点はどうでしたか？", "acceptedAnswer": {"@type": "Answer", "text": "20問のうち llama.cpp 直が14、LM Studio の全部 GPU が13、既定が12でした。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/"}, {"@type": "ListItem", "position": 2, "name": "第33回", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep034/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0f1724; --bg2: #152033; --panel: #1b2940; --line: #2a3b57; --text: #eef3fb; --muted: #9fb0c8; --accent: #ffb547; --blue: #4fb3ff; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: "BIZ UDPGothic", "Yu Gothic UI", "Hiragino Sans", sans-serif; line-height: 1.85; }
+  a { color: var(--blue); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header.top { border-bottom: 1px solid var(--line); background: rgba(15,23,36,.9); position: sticky; top: 0; z-index: 5; backdrop-filter: blur(8px); }
+  header.top .wrap { max-width: 1080px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { color: var(--text); text-decoration: none; font-weight: 700; }
+  .brand span { color: var(--accent); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 700; text-decoration: none; white-space: nowrap; line-height: 1.2; }
+  .btn.sub { background: #ff3b3b; color: #fff; box-shadow: 0 8px 24px rgba(255,59,59,.3); }
+  .btn.ghost { border: 2px solid var(--line); color: var(--text); }
+  .btn.small { height: 36px; padding: 0 16px; font-size: 14px; }
+  .yt { width: 22px; height: 16px; background: #fff; border-radius: 4px; position: relative; flex: none; display: inline-block; }
+  .yt:after { content: ""; position: absolute; left: 8px; top: 4px; border-left: 8px solid #ff3b3b; border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+  nav.crumb { font-size: 13px; color: var(--muted); padding: 18px 0 0; }
+  nav.crumb a { color: var(--muted); }
+  article { padding: 18px 0 56px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; color: var(--muted); font-size: 14px; }
+  .no { color: var(--accent); font-weight: 700; }
+  .tag { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: rgba(79,179,255,.15); color: var(--blue); }
+  h1 { font-size: clamp(24px, 3.6vw, 34px); line-height: 1.45; margin: 10px 0 16px; }
+  .lead { color: #d7e0ee; font-size: 17px; }
+  .thumb { position: relative; display: block; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #0b111c; margin: 24px 0 14px; border: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .thumb .play { position: absolute; right: 14px; bottom: 14px; width: 64px; height: 44px; border-radius: 12px; background: rgba(255,59,59,.92); }
+  .thumb .play:after { content: ""; position: absolute; left: 25px; top: 12px; border-left: 17px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+  .watch { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+  h2 { font-size: 21px; margin: 40px 0 12px; padding-left: 12px; border-left: 4px solid var(--accent); line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 400; width: 34%; }
+  td { color: #e6edf7; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; color: #d7e0ee; }
+  .limits { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; color: var(--muted); font-size: 14px; }
+  .limits li { color: var(--muted); }
+  .related { list-style: none; padding: 0; }
+  .related li { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 8px 0; }
+  .related .src { display: inline-block; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-right: 8px; }
+  .related small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { margin-top: 8px; color: #d7e0ee; }
+  .pager { display: flex; justify-content: space-between; gap: 14px; margin-top: 44px; font-size: 14px; }
+  .pager a { flex: 1; display: block; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; color: var(--text); text-decoration: none; }
+  .pager a small { display: block; color: var(--muted); }
+  .pager .next { text-align: right; }
+  .cta { margin-top: 44px; text-align: center; background: linear-gradient(135deg, #1b2940, #20304d); border: 1px solid var(--line); border-radius: 18px; padding: 28px 20px; }
+  .cta p { color: var(--muted); margin: 6px 0 18px; }
+  .note { font-size: 13px; color: var(--muted); margin-top: 26px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 560px) { th { width: 40%; } .pager { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">全自動<span>AI</span>テックラボ</a>
+  <a class="btn sub small" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>登録</a>
+</div></header>
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくずリスト"><a href="../../">トップ</a> ／ <a href="../../#videos">動画</a> ／ 第33回</nav>
+  <article>
+    <div class="meta"><span class="no">第33回</span><span class="tag">ローカルAIアプリ</span><span>公開：<time datetime="2026-12-21">2026年12月21日</time></span><span>動画 7分53秒</span></div>
+    <h1>LM Studio で Qwen4-35B-A3B（2bit）を動かすと：既定では 30.0トークン/秒で llama.cpp 直の約5分の1。全部 GPU に載せても 126.3 で約12%遅く、温度0でも20問中18問で答えが違った</h1>
+    <p class="lead">第29回で llama.cpp に直接載せた Qwen4-35B-A3B を、同じモデルのファイルのまま LM Studio 0.4.31 で動かし、速さと答えが同じになるかを比べました。LM Studio の既定の載せ方と、全部を GPU に載せる指定を試し、llama.cpp 直も同じ日に測り直しています。試し方は LM Studio を入れる前に保存し、結果を見てから足した条件はそのように書いています。各条件1回の結果です。</p>
+    <a class="thumb" href="https://www.youtube.com/watch?v=fqrn94s77wg" target="_blank" rel="noopener" aria-label="YouTube で動画を見る"><img src="https://i.ytimg.com/vi/fqrn94s77wg/maxresdefault.jpg" alt="第33回のサムネイル" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/fqrn94s77wg/hqdefault.jpg'}"><span class="play"></span></a>
+    <div class="watch"><a class="btn sub" href="https://www.youtube.com/watch?v=fqrn94s77wg" target="_blank" rel="noopener"><span class="yt"></span>YouTube で見る</a><a class="btn ghost" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener">チャンネル登録</a></div>
+    <p class="note">YouTube のタイトル：LM Studio × Qwen4-35B、16GBのGPUで既定のままだと30トークン/秒｜第33回</p>
+
+    <h2>この回で試したこと</h2>
+    <table><tr><th>PC</th><td>RTX 5070 Ti 16GB、メモリ 31.4GB。ほかのアプリは運営のまま</td></tr><tr><th>LM Studio</th><td>0.4.31（公式のインストーラ、署名を確認）。画面は使わず、付属のコマンド lms で操作。試験後にアンインストール</td></tr><tr><th>中の llama.cpp</th><td>入れた直後は 2.86.1、測った記録では 2.87.0（LM Studio が自分で更新したとみられる）</td></tr><tr><th>モデル</th><td>第29回と同じファイル（2bit UD-IQ2_XXS・3bit UD-Q3_K_XL）。新しくダウンロードせず、ハードリンクで見せた</td></tr><tr><th>LM Studio の既定</th><td>文脈 8192、同時に4つ。「GPU 専用メモリだけに重みを載せる」は OFF</td></tr><tr><th>比べる相手</th><td>llama.cpp 直（v1.1.1 nightly b12977、何も付けない起動、文脈 8192）。2bit は同じ日に測り直した</td></tr><tr><th>試した日</th><td>2026-12-17</td></tr></table>
+
+    <h2>結果（実測）</h2>
+    <table><tr><th>2bit 既定</th><td>30.0トークン/秒。LM Studio は41層のうち20層だけを GPU に載せた</td></tr><tr><th>2bit 全部 GPU（--gpu max）</th><td>126.3トークン/秒。同時に1つにしても 126.0 で変わらず</td></tr><tr><th>llama.cpp 直 2bit</th><td>144.2トークン/秒（12/17 測り直し）。第29回は 148.3</td></tr><tr><th>2bit の比べ</th><td>LM Studio の既定は llama.cpp 直の約5分の1（0.21倍）。全部 GPU でも約12%遅い（0.88倍）。GPU の使用の増えはほぼ同じ（11,395MiB と 11,427MiB）</td></tr><tr><th>3bit</th><td>既定 19.4、全部 GPU 4.5トークン/秒（どちらも考える部分が出たまま）。llama.cpp 直（第29回）は 91.4</td></tr><tr><th>3bit を全部 GPU にしたとき</th><td>GPU 16GB を使い切り、足りない分が PC のメモリ（共有メモリ）に回って遅くなった</td></tr><tr><th>載せる層が少なかったわけ</th><td>LM Studio は 2bit を全部載せると 24.82GB と見積もった（実際は約11.1GiB）。単語ごとの表（10.7GiB）も GPU に載る分として数えたとみられる</td></tr><tr><th>考える部分の止め方</th><td>第29回と同じ指定は効かず、別の指定で止めた。止めずに測った条件も、1秒あたりで表に残した</td></tr><tr><th>形の指示20問</th><td>llama.cpp 直 14、LM Studio 全部 GPU 13、LM Studio 既定 12</td></tr><tr><th>答えが同じか</th><td>温度0・同じ問いで、LM Studio の答えは llama.cpp 直と18問で違った（同じは 2/20）。llama.cpp 直は9日あけても20問とも同じだった</td></tr><tr><th>同じ語を避ける設定を外す（結果を見てから足した）</th><td>repeat penalty を 1.0 にすると、同じ答えは 2→5問、点は 13→14</td></tr><tr><th>既定で止まらなかった答え</th><td>既定の載せ方では2問が上限の1024トークンまで書き続けた（英語の言い回しを繰り返す、漢字を使わない問いで書き直しを続ける）</td></tr><tr><th>英語・簡体字の混ざり（18問中）</th><td>llama.cpp 直 5、LM Studio 全部 GPU 4、既定 7</td></tr></table>
+
+    <h2>わかったこと</h2>
+    <ul><li>同じモデルのファイルでも、LM Studio の既定では 2bit が 30.0トークン/秒で、llama.cpp 直（144.2）の約5分の1だった</li><li>LM Studio はモデルの大きさを多めに見積もり、41層のうち20層しか GPU に載せなかった</li><li>全部 GPU に載せる指定で 126.3 まで上がったが、それでも llama.cpp 直より約12%遅かった</li><li>3bit は、試した2つの指定ではどちらも llama.cpp 直に遠く及ばなかった</li><li>温度0でも、LM Studio と llama.cpp 直では20問中18問で答えが違った。違いの一部は同じ語を避ける既定の設定だった</li></ul>
+
+    <h2>結果の範囲</h2>
+    <div class="limits"><ul><li>このPC・この版（LM Studio 0.4.31）・各条件1回の結果です</li><li>全部 GPU でも約12%遅い原因は確かめていません（中の llama.cpp の版の違いなどが候補）</li><li>LM Studio の見積もりの中身はログに出ないので、単語ごとの表を数えたというのは「とみられる」です</li><li>repeat penalty を 1.0 にした試しは、結果を見てから足しました。LM Studio の既定の値は記録に出ておらず、確かめていません。残りの差の原因も確かめていません</li><li>3bit で、載せる層の数を手で選ぶ・専用メモリだけにする設定は試していません</li><li>3bit を全部 GPU にしたとき、PC の物理メモリの空きは最小 13MiB まで減りました</li><li>LM Studio は試験後にアンインストールし、作業フォルダの外に残ったファイルや登録も消しました</li></ul></div>
+
+    <h2>よくある質問</h2>
+    <details open><summary>LM Studio で動かすと llama.cpp と同じ速さになりますか？</summary><p>この試験ではなりませんでした。2bit は LM Studio の既定で 30.0、全部 GPU に載せる指定で 126.3トークン/秒で、llama.cpp 直（144.2）より遅かったです。</p></details><details open><summary>なぜ既定だと遅いのですか？</summary><p>LM Studio が 41層のうち20層しか GPU に載せなかったためです。モデルの大きさを 24.82GB と見積もりましたが、実際に GPU で使ったのは約11.1GiB でした。</p></details><details open><summary>3bit はどうでしたか？</summary><p>既定で 19.4、全部 GPU で 4.5トークン/秒でした。全部 GPU では 16GB を使い切って PC のメモリに回り、遅くなりました。llama.cpp 直（第29回）は 91.4 でした。</p></details><details open><summary>答えは同じになりますか？</summary><p>温度0・同じ問いでも、20問中18問で答えが違いました。同じ語を避ける設定（repeat penalty）を 1.0 にすると、同じ答えは5問に増えました（結果を見てから足した試し）。</p></details><details open><summary>形の指示の点はどうでしたか？</summary><p>20問のうち llama.cpp 直が14、LM Studio の全部 GPU が13、既定が12でした。</p></details>
+
+    
+    <div class="pager"><a href="../ep033/"><small>← 前の回</small>第32回</a><span></span></div>
+
+    <div class="cta">
+      <b>次の検証も、YouTube で公開しています</b>
+      <p>月・水・金の18:00に、話題の技術を手元のゲーミングPCで試した結果を出しています。</p>
+      <a class="btn sub" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>チャンネル登録する</a>
+    </div>
+    <p class="note">このページと動画は、AI（Anthropic の Claude）が検証の記録をもとに作り、人間の運営が公開を承認しています。数値は記録（ログ）の値です。音声：VOICEVOX:春日部つむぎ ／ 映像の一部：Google Veo（AI生成）</p>
+  </article>
+</div>
+<footer><div class="wrap">© 全自動AIテックラボ（個人運営）　<a href="../../">トップ</a>　<a href="../../privacy.html">プライバシーポリシー</a>　<a href="https://www.youtube.com/@auto-ai-techlab" target="_blank" rel="noopener">YouTube チャンネル</a></div></footer>
+</body>
+</html>
