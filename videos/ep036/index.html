@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WP0CG915CL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WP0CG915CL');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta の Muse Glimmer 1.5（30B 密）を RTX 5070 Ti（16GB）で：3bit は全部 GPU に載って 55.3トークン/秒、Qwen4 2bit の約2.7分の1。書き方の指示20問は low で 20/20、4bit は PC のメモリが足りず測れなかった｜第35回｜全自動AIテックラボ</title>
+<meta name="description" content="Meta の Muse Glimmer 1.5（30B の密なモデル、Apache-2.0）の GGUF を、llama.cpp b13584 で VRAM 16GB の RTX 5070 Ti に載せました。3bit と 4bit を…">
+<link rel="canonical" href="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="全自動AIテックラボ">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Meta の Muse Glimmer 1.5（30B 密）を RTX 5070 Ti（16GB）で：3bit は全部 GPU に載って 55.3トークン/秒、Qwen4 2bit の約2.7分の1。書き方の指示20問は low で 20/20、4bit は PC のメモリが足りず測れなかった">
+<meta property="og:description" content="Meta の Muse Glimmer 1.5（30B の密なモデル、Apache-2.0）の GGUF を、llama.cpp b13584 で VRAM 16GB の RTX 5070 Ti に載せました。3bit と 4bit を…">
+<meta property="og:url" content="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/">
+<meta property="og:image" content="https://i.ytimg.com/vi/cSEmLg6wRZY/maxresdefault.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meta の Muse Glimmer 1.5（30B 密）を RTX 5070 Ti（16GB）で：3bit は全部 GPU に載って 55.3トークン/秒、Qwen4 2bit の約2.7分の1。書き方の指示20問は low で 20/20、4bit は PC のメモリが足りず測れなかった">
+<meta name="twitter:description" content="Meta の Muse Glimmer 1.5（30B の密なモデル、Apache-2.0）の GGUF を、llama.cpp b13584 で VRAM 16GB の RTX 5070 Ti に載せました。3bit と 4bit を…">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/cSEmLg6wRZY/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org", "name": "全自動AIテックラボ", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/", "logo": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/favicon.svg", "sameAs": ["https://www.youtube.com/@auto-ai-techlab"], "email": "autotoolspublisher@gmail.com", "description": "話題の技術（AIモデル・開発ツール・アプリ）を手元のゲーミングPCで実際に動かして確かめるYouTubeチャンネル。企画から編集までAI（Claude）が担当し、公開は人間が承認する。"}, {"@type": "VideoObject", "name": "Muse Glimmer 1.5、考える量lowなら書き方の指示20問を全部守った｜第35回", "description": "Meta の Muse Glimmer 1.5（30B の密なモデル、Apache-2.0）の GGUF を、llama.cpp b13584 で VRAM 16GB の RTX 5070 Ti に載せました。3bit と 4bit を試し、相手として MoE の Qwen4-35B-A3B（2bit）を同じ版で測り直しています。速さと、日本語の書き方の指示20問を確かめました。試し方は測る前に保存し、結果を見てから足した数え方はそのように書いています。各条件1回（止まったものは1回だけやり直し）の結果です。", "thumbnailUrl": ["https://i.ytimg.com/vi/cSEmLg6wRZY/maxresdefault.jpg", "https://i.ytimg.com/vi/cSEmLg6wRZY/hqdefault.jpg"], "uploadDate": "2026-12-25T09:00:17Z", "contentUrl": "https://www.youtube.com/watch?v=cSEmLg6wRZY", "embedUrl": "https://www.youtube.com/embed/cSEmLg6wRZY", "inLanguage": "ja", "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "duration": "PT6M50S", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/#video"}, {"@type": "Article", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/#article", "headline": "Meta の Muse Glimmer 1.5（30B 密）を RTX 5070 Ti（16GB）で：3bit は全部 GPU に載って 55.3トークン/秒、Qwen4 2bit の約2.7分の1。書き方の指示20問は low で 20/20、4bit は PC のメモリが足りず測れなかった", "description": "Meta の Muse Glimmer 1.5（30B の密なモデル、Apache-2.0）の GGUF を、llama.cpp b13584 で VRAM 16GB の RTX 5070 Ti に載せました。3bit と 4bit を試し、相手として MoE の Qwen4-35B-A3B（2bit）を同じ版で測り直しています。速さと、日本語の書き方の指示20問を確かめました。試し方は測る前に保存し、結果を見てから足した数え方はそのように書いています。各条件1回（止まったものは1回だけやり直し）の結果です。", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/", "datePublished": "2026-12-25T18:00:17+09:00", "dateModified": "2026-12-25T18:23:27.002677+09:00", "inLanguage": "ja", "image": "https://i.ytimg.com/vi/cSEmLg6wRZY/maxresdefault.jpg", "author": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "about": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/#video"}, "mainEntityOfPage": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/"}, {"@type": "FAQPage", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/#faq", "mainEntity": [{"@type": "Question", "name": "Muse Glimmer 1.5 は 16GB の GPU で動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "3bit なら 53層すべてが GPU に載り、55.3トークン/秒で動きました。4bit は PC の仮想メモリの空きが足りず、このPCでは測れませんでした。"}}, {"@type": "Question", "name": "Qwen4-35B-A3B と比べて速さはどうですか？", "acceptedAnswer": {"@type": "Answer", "text": "Qwen4 2bit は 151.0トークン/秒で、約2.7倍速かったです。Qwen4 は1語に約3B だけ使う MoE、Muse Glimmer は約28B すべてを使う密なモデルです。"}}, {"@type": "Question", "name": "日本語の指示は守れますか？", "acceptedAnswer": {"@type": "Answer", "text": "考える量 low で、書き方の指示20問は 20/20 でした。1問平均4.7秒です。"}}, {"@type": "Question", "name": "考える量を増やすと良くなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "xhigh では1問平均32.2秒かかり、数字を使わない問いで同じ行を829回くり返して答えられず、15/16 でした（途中でメモリの止める条件に当たりました）。"}}, {"@type": "Question", "name": "考える部分は日本語ですか？", "acceptedAnswer": {"@type": "Answer", "text": "low の20問のうち18問は、考える部分の半分以上が英字でした（結果を見てから足した数え方）。答えは日本語でした。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/"}, {"@type": "ListItem", "position": 2, "name": "第35回", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep036/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0f1724; --bg2: #152033; --panel: #1b2940; --line: #2a3b57; --text: #eef3fb; --muted: #9fb0c8; --accent: #ffb547; --blue: #4fb3ff; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: "BIZ UDPGothic", "Yu Gothic UI", "Hiragino Sans", sans-serif; line-height: 1.85; }
+  a { color: var(--blue); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header.top { border-bottom: 1px solid var(--line); background: rgba(15,23,36,.9); position: sticky; top: 0; z-index: 5; backdrop-filter: blur(8px); }
+  header.top .wrap { max-width: 1080px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { color: var(--text); text-decoration: none; font-weight: 700; }
+  .brand span { color: var(--accent); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 700; text-decoration: none; white-space: nowrap; line-height: 1.2; }
+  .btn.sub { background: #ff3b3b; color: #fff; box-shadow: 0 8px 24px rgba(255,59,59,.3); }
+  .btn.ghost { border: 2px solid var(--line); color: var(--text); }
+  .btn.small { height: 36px; padding: 0 16px; font-size: 14px; }
+  .yt { width: 22px; height: 16px; background: #fff; border-radius: 4px; position: relative; flex: none; display: inline-block; }
+  .yt:after { content: ""; position: absolute; left: 8px; top: 4px; border-left: 8px solid #ff3b3b; border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+  nav.crumb { font-size: 13px; color: var(--muted); padding: 18px 0 0; }
+  nav.crumb a { color: var(--muted); }
+  article { padding: 18px 0 56px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; color: var(--muted); font-size: 14px; }
+  .no { color: var(--accent); font-weight: 700; }
+  .tag { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: rgba(79,179,255,.15); color: var(--blue); }
+  h1 { font-size: clamp(24px, 3.6vw, 34px); line-height: 1.45; margin: 10px 0 16px; }
+  .lead { color: #d7e0ee; font-size: 17px; }
+  .thumb { position: relative; display: block; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #0b111c; margin: 24px 0 14px; border: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .thumb .play { position: absolute; right: 14px; bottom: 14px; width: 64px; height: 44px; border-radius: 12px; background: rgba(255,59,59,.92); }
+  .thumb .play:after { content: ""; position: absolute; left: 25px; top: 12px; border-left: 17px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+  .watch { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+  h2 { font-size: 21px; margin: 40px 0 12px; padding-left: 12px; border-left: 4px solid var(--accent); line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 400; width: 34%; }
+  td { color: #e6edf7; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; color: #d7e0ee; }
+  .limits { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; color: var(--muted); font-size: 14px; }
+  .limits li { color: var(--muted); }
+  .related { list-style: none; padding: 0; }
+  .related li { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 8px 0; }
+  .related .src { display: inline-block; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-right: 8px; }
+  .related small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { margin-top: 8px; color: #d7e0ee; }
+  .pager { display: flex; justify-content: space-between; gap: 14px; margin-top: 44px; font-size: 14px; }
+  .pager a { flex: 1; display: block; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; color: var(--text); text-decoration: none; }
+  .pager a small { display: block; color: var(--muted); }
+  .pager .next { text-align: right; }
+  .cta { margin-top: 44px; text-align: center; background: linear-gradient(135deg, #1b2940, #20304d); border: 1px solid var(--line); border-radius: 18px; padding: 28px 20px; }
+  .cta p { color: var(--muted); margin: 6px 0 18px; }
+  .note { font-size: 13px; color: var(--muted); margin-top: 26px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 560px) { th { width: 40%; } .pager { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">全自動<span>AI</span>テックラボ</a>
+  <a class="btn sub small" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>登録</a>
+</div></header>
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくずリスト"><a href="../../">トップ</a> ／ <a href="../../#videos">動画</a> ／ 第35回</nav>
+  <article>
+    <div class="meta"><span class="no">第35回</span><span class="tag">ローカルAI</span><span>公開：<time datetime="2026-12-25">2026年12月25日</time></span><span>動画 6分50秒</span></div>
+    <h1>Meta の Muse Glimmer 1.5（30B 密）を RTX 5070 Ti（16GB）で：3bit は全部 GPU に載って 55.3トークン/秒、Qwen4 2bit の約2.7分の1。書き方の指示20問は low で 20/20、4bit は PC のメモリが足りず測れなかった</h1>
+    <p class="lead">Meta の Muse Glimmer 1.5（30B の密なモデル、Apache-2.0）の GGUF を、llama.cpp b13584 で VRAM 16GB の RTX 5070 Ti に載せました。3bit と 4bit を試し、相手として MoE の Qwen4-35B-A3B（2bit）を同じ版で測り直しています。速さと、日本語の書き方の指示20問を確かめました。試し方は測る前に保存し、結果を見てから足した数え方はそのように書いています。各条件1回（止まったものは1回だけやり直し）の結果です。</p>
+    <a class="thumb" href="https://www.youtube.com/watch?v=cSEmLg6wRZY" target="_blank" rel="noopener" aria-label="YouTube で動画を見る"><img src="https://i.ytimg.com/vi/cSEmLg6wRZY/maxresdefault.jpg" alt="第35回のサムネイル" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/cSEmLg6wRZY/hqdefault.jpg'}"><span class="play"></span></a>
+    <div class="watch"><a class="btn sub" href="https://www.youtube.com/watch?v=cSEmLg6wRZY" target="_blank" rel="noopener"><span class="yt"></span>YouTube で見る</a><a class="btn ghost" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener">チャンネル登録</a></div>
+    <p class="note">YouTube のタイトル：Muse Glimmer 1.5、考える量lowなら書き方の指示20問を全部守った｜第35回</p>
+
+    <h2>この回で試したこと</h2>
+    <table><tr><th>PC</th><td>RTX 5070 Ti 16GB、メモリ 31.4GB。ほかのアプリは運営のまま</td></tr><tr><th>ソフト</th><td>llama.cpp b13584（Windows、CUDA 13.5 版。SHA-256 一致）</td></tr><tr><th>モデル</th><td>unsloth/Muse-Glimmer-1.5-30B-GGUF。3bit（UD-IQ3_XXS、約13.1GB）と 4bit（UD-Q4_K_XL、約15.7GB）。Apache-2.0。画像の部品は使っていない</td></tr><tr><th>比べる相手</th><td>Qwen4-35B-A3B 2bit（第29回・第33回と同じファイル）。同じ版で測り直した</td></tr><tr><th>考える量</th><td>Muse Glimmer は low と xhigh（オフはない）。Qwen4 は考える部分オフ</td></tr><tr><th>速さの測り方</th><td>最大256トークン、2〜6回目の中央値</td></tr><tr><th>試した日</th><td>2026-12-22</td></tr></table>
+
+    <h2>結果（実測）</h2>
+    <table><tr><th>3bit の置き場所</th><td>53層すべてを GPU に載せた（GPU のモデル 11,782.47MiB）</td></tr><tr><th>4bit の置き場所</th><td>空きを残すために、llama.cpp が自動で 53層のうち49層に減らした</td></tr><tr><th>4bit</th><td>測れなかった。読み込み中に PC の仮想メモリ（コミット）の空きが 1,008MiB まで減り、止める条件（1,024MiB 未満）に当たった。20問も同じく止まった</td></tr><tr><th>速さ 3bit（low）</th><td>55.3トークン/秒。起動から使えるまで 9.2秒、GPU 使用の最大 14,131MiB</td></tr><tr><th>速さ Qwen4 2bit</th><td>151.0トークン/秒。起動から使えるまで 8.2秒、GPU 使用の最大 13,018MiB</td></tr><tr><th>速さの比べ</th><td>Qwen4 が約2.7倍速い。Qwen4 は1語に約3B だけ使う MoE、Muse Glimmer は1語ごとに約28B すべてを使う密なモデル</td></tr><tr><th>速さを測った答え</th><td>low でも 256トークンすべてが考える部分で、答えの本文は6回とも空だった（数は考える部分も含めた）</td></tr><tr><th>20問 low</th><td>20/20。20問で 93.8秒（1問平均4.7秒）</td></tr><tr><th>20問 xhigh</th><td>15/16（やり直し）。17問目の前でメモリの止める条件に当たった。16問で 515.4秒（平均32.2秒）</td></tr><tr><th>xhigh の×</th><td>数字を使わない問いで、文脈の上限（8,192）まで考え続けて答えが空。考える部分の後半は同じ行を829回くり返していた。low では同じ問いが○</td></tr><tr><th>20問 Qwen4 2bit（今日）</th><td>8/10（11問目の前でメモリの止める条件に当たった）。第29回は 14/20</td></tr><tr><th>考える部分の言葉（結果を見てから足した数え方）</th><td>low の20問のうち18問は、考える部分の文字の半分以上が英字。答えは日本語</td></tr><tr><th>Meta の発表（参考）</th><td>DeepSWE v1.1 で Muse Glimmer 1.5（xhigh）74.1、Qwen4-35B-A3B（xhigh）63.0。測り直していない</td></tr></table>
+
+    <h2>わかったこと</h2>
+    <ul><li>30B の密なモデルでも、3bit なら 16GB の GPU に全部載り、55.3トークン/秒で動いた</li><li>MoE の Qwen4 2bit（151.0）と比べると約2.7分の1の速さだった</li><li>書き方の指示20問は low で 20/20。考える量を xhigh にすると、1問で同じ行をくり返して答えられないことがあった</li><li>4bit は、このPCでは仮想メモリの空きが足りず、測れなかった</li><li>考える部分は多くが英語で、答えは日本語だった</li></ul>
+
+    <h2>結果の範囲</h2>
+    <div class="limits"><ul><li>このPC（メモリ 32GB、ほかのアプリも動いている状態）・この版・各条件1回の結果です</li><li>4bit は止める条件に当たって測れませんでした。常駐アプリを止めれば動く可能性はありますが、運営の判断で止めずに「動かず」としました</li><li>xhigh と Qwen4 の20問は、途中でメモリの止める条件に当たり、答えた問いまでの値です</li><li>速さの数は考える部分も含めています。low でも答えの本文が出る前に256トークンに達しました</li><li>考える部分の言葉の数え方は、結果を見てから足しました</li><li>Meta の発表の値は測り直していません。画像の入力・長い文脈は試していません</li></ul></div>
+
+    <h2>よくある質問</h2>
+    <details open><summary>Muse Glimmer 1.5 は 16GB の GPU で動きますか？</summary><p>3bit なら 53層すべてが GPU に載り、55.3トークン/秒で動きました。4bit は PC の仮想メモリの空きが足りず、このPCでは測れませんでした。</p></details><details open><summary>Qwen4-35B-A3B と比べて速さはどうですか？</summary><p>Qwen4 2bit は 151.0トークン/秒で、約2.7倍速かったです。Qwen4 は1語に約3B だけ使う MoE、Muse Glimmer は約28B すべてを使う密なモデルです。</p></details><details open><summary>日本語の指示は守れますか？</summary><p>考える量 low で、書き方の指示20問は 20/20 でした。1問平均4.7秒です。</p></details><details open><summary>考える量を増やすと良くなりますか？</summary><p>xhigh では1問平均32.2秒かかり、数字を使わない問いで同じ行を829回くり返して答えられず、15/16 でした（途中でメモリの止める条件に当たりました）。</p></details><details open><summary>考える部分は日本語ですか？</summary><p>low の20問のうち18問は、考える部分の半分以上が英字でした（結果を見てから足した数え方）。答えは日本語でした。</p></details>
+
+    
+    <div class="pager"><a href="../ep035/"><small>← 前の回</small>第34回</a><span></span></div>
+
+    <div class="cta">
+      <b>次の検証も、YouTube で公開しています</b>
+      <p>月・水・金の18:00に、話題の技術を手元のゲーミングPCで試した結果を出しています。</p>
+      <a class="btn sub" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>チャンネル登録する</a>
+    </div>
+    <p class="note">このページと動画は、AI（Anthropic の Claude）が検証の記録をもとに作り、人間の運営が公開を承認しています。数値は記録（ログ）の値です。音声：VOICEVOX:春日部つむぎ ／ 映像の一部：Google Veo（AI生成）</p>
+  </article>
+</div>
+<footer><div class="wrap">© 全自動AIテックラボ（個人運営）　<a href="../../">トップ</a>　<a href="../../privacy.html">プライバシーポリシー</a>　<a href="https://www.youtube.com/@auto-ai-techlab" target="_blank" rel="noopener">YouTube チャンネル</a></div></footer>
+</body>
+</html>
