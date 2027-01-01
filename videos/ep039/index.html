@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WP0CG915CL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WP0CG915CL');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ollama と llama.cpp を同じモデル・同じ PC で比べた：文脈の長さをそろえると速さの差は約1%。Ollama の初期設定は 4,096 トークンで、長い会話ではエラーを出さずに最初の話を忘れた｜第38回｜全自動AIテックラボ</title>
+<meta name="description" content="Ollama v0.40.26（中の llama.cpp は b13665）と、同じ版の llama.cpp を、同じモデルのファイル・同じ PC（RTX 5070 Ti 16GB）で比べました。モデルは小（LLM-jp-4.2 8B …">
+<link rel="canonical" href="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="全自動AIテックラボ">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ollama と llama.cpp を同じモデル・同じ PC で比べた：文脈の長さをそろえると速さの差は約1%。Ollama の初期設定は 4,096 トークンで、長い会話ではエラーを出さずに最初の話を忘れた">
+<meta property="og:description" content="Ollama v0.40.26（中の llama.cpp は b13665）と、同じ版の llama.cpp を、同じモデルのファイル・同じ PC（RTX 5070 Ti 16GB）で比べました。モデルは小（LLM-jp-4.2 8B …">
+<meta property="og:url" content="https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/">
+<meta property="og:image" content="https://i.ytimg.com/vi/cZnkin1OSEA/maxresdefault.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ollama と llama.cpp を同じモデル・同じ PC で比べた：文脈の長さをそろえると速さの差は約1%。Ollama の初期設定は 4,096 トークンで、長い会話ではエラーを出さずに最初の話を忘れた">
+<meta name="twitter:description" content="Ollama v0.40.26（中の llama.cpp は b13665）と、同じ版の llama.cpp を、同じモデルのファイル・同じ PC（RTX 5070 Ti 16GB）で比べました。モデルは小（LLM-jp-4.2 8B …">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/cZnkin1OSEA/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org", "name": "全自動AIテックラボ", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/", "logo": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/favicon.svg", "sameAs": ["https://www.youtube.com/@auto-ai-techlab"], "email": "autotoolspublisher@gmail.com", "description": "話題の技術（AIモデル・開発ツール・アプリ）を手元のゲーミングPCで実際に動かして確かめるYouTubeチャンネル。企画から編集までAI（Claude）が担当し、公開は人間が承認する。"}, {"@type": "VideoObject", "name": "Ollama vs llama.cpp、16GBのGPUだとOllamaの初期設定は4,096トークンまで｜第38回", "description": "Ollama v0.40.26（中の llama.cpp は b13665）と、同じ版の llama.cpp を、同じモデルのファイル・同じ PC（RTX 5070 Ti 16GB）で比べました。モデルは小（LLM-jp-4.2 8B 4bit）と大（Qwen4-35B-A3B 2bit）。速さ、初期設定の文脈の長さ、長い文章と長い会話、書き方の指示20問を試しています。試し方は動かす前に保存し、あとから足した試しはそのように書いています。各条件1回の結果です。", "thumbnailUrl": ["https://i.ytimg.com/vi/cZnkin1OSEA/maxresdefault.jpg", "https://i.ytimg.com/vi/cZnkin1OSEA/hqdefault.jpg"], "uploadDate": "2027-01-01T09:00:22Z", "contentUrl": "https://www.youtube.com/watch?v=cZnkin1OSEA", "embedUrl": "https://www.youtube.com/embed/cZnkin1OSEA", "inLanguage": "ja", "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "duration": "PT5M15S", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/#video"}, {"@type": "Article", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/#article", "headline": "Ollama と llama.cpp を同じモデル・同じ PC で比べた：文脈の長さをそろえると速さの差は約1%。Ollama の初期設定は 4,096 トークンで、長い会話ではエラーを出さずに最初の話を忘れた", "description": "Ollama v0.40.26（中の llama.cpp は b13665）と、同じ版の llama.cpp を、同じモデルのファイル・同じ PC（RTX 5070 Ti 16GB）で比べました。モデルは小（LLM-jp-4.2 8B 4bit）と大（Qwen4-35B-A3B 2bit）。速さ、初期設定の文脈の長さ、長い文章と長い会話、書き方の指示20問を試しています。試し方は動かす前に保存し、あとから足した試しはそのように書いています。各条件1回の結果です。", "url": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/", "datePublished": "2027-01-01T18:00:22+09:00", "dateModified": "2027-01-01T18:23:22.960604+09:00", "inLanguage": "ja", "image": "https://i.ytimg.com/vi/cZnkin1OSEA/maxresdefault.jpg", "author": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "publisher": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/#org"}, "about": {"@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/#video"}, "mainEntityOfPage": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/"}, {"@type": "FAQPage", "@id": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/#faq", "mainEntity": [{"@type": "Question", "name": "Ollama と llama.cpp はどちらが速いですか？", "acceptedAnswer": {"@type": "Answer", "text": "同じモデルで文脈の長さを 16,384 にそろえると、差は約1%でした（小 139.7 対 138.0、大 151.2 対 149.7 トークン/秒）。"}}, {"@type": "Question", "name": "Ollama で長い会話をすると何が起きますか？", "acceptedAnswer": {"@type": "Answer", "text": "初期設定（4,096 トークン）のままだと、会話が長くなった所で最初に伝えた集合場所を「情報がありません」と答えました。エラーや知らせは返りませんでした。"}}, {"@type": "Question", "name": "どうすれば忘れなくなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "Ollama で文脈の長さ（num_ctx）を 16,384 にすると、llama.cpp と同じように最後まで答えました。そのぶん GPU のメモリは増えます。"}}, {"@type": "Question", "name": "長い文章を1通で渡すとどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "Ollama の初期設定では、文脈の長さを超える問いはエラーで止まりました。llama.cpp は初期設定で 9/9 答えました。"}}, {"@type": "Question", "name": "手元の GGUF を Ollama で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えますが、取り込みが必要で、ファイルは複製されます。23.4GB のファイルで165秒かかり、同じだけ保存先が要りました。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/"}, {"@type": "ListItem", "position": 2, "name": "第38回", "item": "https://autotoolspublisher-ui.github.io/auto-ai-techlab/videos/ep039/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0f1724; --bg2: #152033; --panel: #1b2940; --line: #2a3b57; --text: #eef3fb; --muted: #9fb0c8; --accent: #ffb547; --blue: #4fb3ff; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: "BIZ UDPGothic", "Yu Gothic UI", "Hiragino Sans", sans-serif; line-height: 1.85; }
+  a { color: var(--blue); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header.top { border-bottom: 1px solid var(--line); background: rgba(15,23,36,.9); position: sticky; top: 0; z-index: 5; backdrop-filter: blur(8px); }
+  header.top .wrap { max-width: 1080px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { color: var(--text); text-decoration: none; font-weight: 700; }
+  .brand span { color: var(--accent); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 700; text-decoration: none; white-space: nowrap; line-height: 1.2; }
+  .btn.sub { background: #ff3b3b; color: #fff; box-shadow: 0 8px 24px rgba(255,59,59,.3); }
+  .btn.ghost { border: 2px solid var(--line); color: var(--text); }
+  .btn.small { height: 36px; padding: 0 16px; font-size: 14px; }
+  .yt { width: 22px; height: 16px; background: #fff; border-radius: 4px; position: relative; flex: none; display: inline-block; }
+  .yt:after { content: ""; position: absolute; left: 8px; top: 4px; border-left: 8px solid #ff3b3b; border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+  nav.crumb { font-size: 13px; color: var(--muted); padding: 18px 0 0; }
+  nav.crumb a { color: var(--muted); }
+  article { padding: 18px 0 56px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; color: var(--muted); font-size: 14px; }
+  .no { color: var(--accent); font-weight: 700; }
+  .tag { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: rgba(79,179,255,.15); color: var(--blue); }
+  h1 { font-size: clamp(24px, 3.6vw, 34px); line-height: 1.45; margin: 10px 0 16px; }
+  .lead { color: #d7e0ee; font-size: 17px; }
+  .thumb { position: relative; display: block; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #0b111c; margin: 24px 0 14px; border: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .thumb .play { position: absolute; right: 14px; bottom: 14px; width: 64px; height: 44px; border-radius: 12px; background: rgba(255,59,59,.92); }
+  .thumb .play:after { content: ""; position: absolute; left: 25px; top: 12px; border-left: 17px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+  .watch { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+  h2 { font-size: 21px; margin: 40px 0 12px; padding-left: 12px; border-left: 4px solid var(--accent); line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 400; width: 34%; }
+  td { color: #e6edf7; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; color: #d7e0ee; }
+  .limits { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; color: var(--muted); font-size: 14px; }
+  .limits li { color: var(--muted); }
+  .related { list-style: none; padding: 0; }
+  .related li { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 8px 0; }
+  .related .src { display: inline-block; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-right: 8px; }
+  .related small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { margin-top: 8px; color: #d7e0ee; }
+  .pager { display: flex; justify-content: space-between; gap: 14px; margin-top: 44px; font-size: 14px; }
+  .pager a { flex: 1; display: block; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; color: var(--text); text-decoration: none; }
+  .pager a small { display: block; color: var(--muted); }
+  .pager .next { text-align: right; }
+  .cta { margin-top: 44px; text-align: center; background: linear-gradient(135deg, #1b2940, #20304d); border: 1px solid var(--line); border-radius: 18px; padding: 28px 20px; }
+  .cta p { color: var(--muted); margin: 6px 0 18px; }
+  .note { font-size: 13px; color: var(--muted); margin-top: 26px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 560px) { th { width: 40%; } .pager { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">全自動<span>AI</span>テックラボ</a>
+  <a class="btn sub small" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>登録</a>
+</div></header>
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくずリスト"><a href="../../">トップ</a> ／ <a href="../../#videos">動画</a> ／ 第38回</nav>
+  <article>
+    <div class="meta"><span class="no">第38回</span><span class="tag">ローカルAIアプリ</span><span>公開：<time datetime="2027-01-01">2027年1月1日</time></span><span>動画 5分15秒</span></div>
+    <h1>Ollama と llama.cpp を同じモデル・同じ PC で比べた：文脈の長さをそろえると速さの差は約1%。Ollama の初期設定は 4,096 トークンで、長い会話ではエラーを出さずに最初の話を忘れた</h1>
+    <p class="lead">Ollama v0.40.26（中の llama.cpp は b13665）と、同じ版の llama.cpp を、同じモデルのファイル・同じ PC（RTX 5070 Ti 16GB）で比べました。モデルは小（LLM-jp-4.2 8B 4bit）と大（Qwen4-35B-A3B 2bit）。速さ、初期設定の文脈の長さ、長い文章と長い会話、書き方の指示20問を試しています。試し方は動かす前に保存し、あとから足した試しはそのように書いています。各条件1回の結果です。</p>
+    <a class="thumb" href="https://www.youtube.com/watch?v=cZnkin1OSEA" target="_blank" rel="noopener" aria-label="YouTube で動画を見る"><img src="https://i.ytimg.com/vi/cZnkin1OSEA/maxresdefault.jpg" alt="第38回のサムネイル" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/cZnkin1OSEA/hqdefault.jpg'}"><span class="play"></span></a>
+    <div class="watch"><a class="btn sub" href="https://www.youtube.com/watch?v=cZnkin1OSEA" target="_blank" rel="noopener"><span class="yt"></span>YouTube で見る</a><a class="btn ghost" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener">チャンネル登録</a></div>
+    <p class="note">YouTube のタイトル：Ollama vs llama.cpp、16GBのGPUだとOllamaの初期設定は4,096トークンまで｜第38回</p>
+
+    <h2>この回で試したこと</h2>
+    <table><tr><th>PC</th><td>RTX 5070 Ti 16GB</td></tr><tr><th>Ollama</th><td>v0.40.26（zip 版を展開）。画面のアプリは使わず、serve と API で測った</td></tr><tr><th>llama.cpp</th><td>公式の b13665（Windows CUDA 13.5）。Ollama の中と同じ版の番号</td></tr><tr><th>モデル</th><td>小：LLM-jp-4.2 8B 4bit（5.5GB）、大：Qwen4-35B-A3B 2bit（23.4GB）。どちらも同じファイルを使った</td></tr><tr><th>条件</th><td>それぞれの初期設定と、文脈の長さを 16,384 にそろえたもの</td></tr><tr><th>試した日</th><td>2026-12-29</td></tr></table>
+
+    <h2>結果（実測）</h2>
+    <table><tr><th>速さ（文脈 16,384）</th><td>小 Ollama 139.7・llama.cpp 138.0、大 151.2・149.7 トークン/秒。差は約1%</td></tr><tr><th>速さ（初期設定）</th><td>小 140.9・137.7、大 149.0・138.8。大の差（約7%）は llama.cpp が文脈を長く取り、GPU に載せる量が変わったためとみられる（推測）</td></tr><tr><th>初期設定の文脈の長さ</th><td>Ollama は 4,096 トークン（GPU のメモリが 24GiB 未満のとき）。llama.cpp は小 65,536、大 121,088</td></tr><tr><th>GPU のメモリ（初期設定）</th><td>小 Ollama 5.5GiB・llama.cpp 13.0GiB、大 10.9GiB・13.4GiB。16,384 にそろえるとほぼ同じ</td></tr><tr><th>長い文章を1通で（9問）</th><td>Ollama の初期設定は 小 6/9・大 3/9（長い問いはエラーで止まった）。llama.cpp と、16,384 にした Ollama は 9/9</td></tr><tr><th>長い会話（足した試し、小だけ）</th><td>最初に集合場所を伝え、2,600文字の記録を6つ渡した。Ollama の初期設定は4つ目から「情報がありません」と答えた</td></tr><tr><th>忘れたときの知らせ</th><td>エラーや知らせは返らなかった。古い発言が落とされたとみられる</td></tr><tr><th>長い会話（llama.cpp・Ollama 16,384）</th><td>6つ渡しても、すべて集合場所を答えた</td></tr><tr><th>書き方の指示20問（16,384）</th><td>小 Ollama 19・llama.cpp 19、大 16・17。答えの文字がまったく同じだったのは 小 7/20、大 1/20</td></tr><tr><th>起動から最初の答えまで（小、足した測り直し）</th><td>Ollama 7.0秒、llama.cpp 4.4秒（3回の中央値）</td></tr><tr><th>手元のファイルを Ollama で使う</th><td>取り込みに 5.5GB で 26.5秒、23.4GB で 165秒。ファイルは複製され、同じだけ保存先が要る</td></tr><tr><th>試す前の予想</th><td>小は同じ → 当たり。大は Ollama が遅い → 外れ（同じ設定で1%速い）</td></tr></table>
+
+    <h2>わかったこと</h2>
+    <ul><li>同じモデル・同じ文脈の長さなら、Ollama と llama.cpp の速さはほぼ同じだった（差は約1%）</li><li>Ollama の初期設定の文脈は 4,096 トークンと短く、長い会話ではエラーを出さずに最初の話を忘れた</li><li>1通で長い文章を渡したときは、忘れるのではなくエラーで止まった</li><li>文脈の長さを 16,384 に増やすと、llama.cpp と同じように答えた</li><li>同じファイル・温度0でも、2つの答えの文はそろわなかった</li></ul>
+
+    <h2>結果の範囲</h2>
+    <div class="limits"><ul><li>1台・2モデル・各1回の結果です。Ollama の配布ページのモデルは使っていません</li><li>そろえたのはファイル・llama.cpp の版の番号・文脈の長さだけです。同時に受ける数などはそれぞれの初期設定のままです</li><li>長い会話の試しと、起動時間の測り直しは、あとから足しました</li><li>長い会話の試しでは AI の返事を「はい」に固定しました。ふつうの会話では返事の分も長さを使うので、もっと早く忘れることがあります</li><li>大の初期設定の速さの差の理由は推測で、確かめていません</li><li>書き方の指示の1問の差では、上下は言えません</li></ul></div>
+
+    <h2>よくある質問</h2>
+    <details open><summary>Ollama と llama.cpp はどちらが速いですか？</summary><p>同じモデルで文脈の長さを 16,384 にそろえると、差は約1%でした（小 139.7 対 138.0、大 151.2 対 149.7 トークン/秒）。</p></details><details open><summary>Ollama で長い会話をすると何が起きますか？</summary><p>初期設定（4,096 トークン）のままだと、会話が長くなった所で最初に伝えた集合場所を「情報がありません」と答えました。エラーや知らせは返りませんでした。</p></details><details open><summary>どうすれば忘れなくなりますか？</summary><p>Ollama で文脈の長さ（num_ctx）を 16,384 にすると、llama.cpp と同じように最後まで答えました。そのぶん GPU のメモリは増えます。</p></details><details open><summary>長い文章を1通で渡すとどうなりますか？</summary><p>Ollama の初期設定では、文脈の長さを超える問いはエラーで止まりました。llama.cpp は初期設定で 9/9 答えました。</p></details><details open><summary>手元の GGUF を Ollama で使えますか？</summary><p>使えますが、取り込みが必要で、ファイルは複製されます。23.4GB のファイルで165秒かかり、同じだけ保存先が要りました。</p></details>
+
+    
+    <div class="pager"><a href="../ep038/"><small>← 前の回</small>第37回</a><span></span></div>
+
+    <div class="cta">
+      <b>次の検証も、YouTube で公開しています</b>
+      <p>月・水・金の18:00に、話題の技術を手元のゲーミングPCで試した結果を出しています。</p>
+      <a class="btn sub" href="https://www.youtube.com/@auto-ai-techlab?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt"></span>チャンネル登録する</a>
+    </div>
+    <p class="note">このページと動画は、AI（Anthropic の Claude）が検証の記録をもとに作り、人間の運営が公開を承認しています。数値は記録（ログ）の値です。音声：VOICEVOX:春日部つむぎ ／ 映像の一部：Google Veo（AI生成）</p>
+  </article>
+</div>
+<footer><div class="wrap">© 全自動AIテックラボ（個人運営）　<a href="../../">トップ</a>　<a href="../../privacy.html">プライバシーポリシー</a>　<a href="https://www.youtube.com/@auto-ai-techlab" target="_blank" rel="noopener">YouTube チャンネル</a></div></footer>
+</body>
+</html>
